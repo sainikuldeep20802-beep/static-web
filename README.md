@@ -1,4 +1,4 @@
-# task_6
+# publish a static web on S3
 step1: create s3 bucket and a html file.
 <img width="1907" height="1078" alt="create_s3" src="https://github.com/user-attachments/assets/7946ccd1-72d1-439d-9587-5138e23b359c" />
 
